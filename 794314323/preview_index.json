@@ -1,32 +1,8 @@
 {
   "qq_number": "1276114154",
   "group_number": "794314323",
-  "updated_at": "2026-04-22T16:19:17.952425",
+  "updated_at": "2026-04-23T15:38:36.957564",
   "skins": [
-    {
-      "name": "诗涵の萌萌美乐蒂 无漂①",
-      "file": "诗涵の萌萌美乐蒂无漂①.bds",
-      "thumb": "诗涵の萌萌美乐蒂无漂①.bds_py_26_light_thumb.png",
-      "full": "诗涵の萌萌美乐蒂无漂①.bds_py_26_light.png"
-    },
-    {
-      "name": "诗涵の萌萌美乐蒂 无漂②",
-      "file": "诗涵の萌萌美乐蒂无漂②.bds",
-      "thumb": "诗涵の萌萌美乐蒂无漂②.bds_py_26_light_thumb.png",
-      "full": "诗涵の萌萌美乐蒂无漂②.bds_py_26_light.png"
-    },
-    {
-      "name": "诗涵の萌萌美乐蒂 有漂②",
-      "file": "诗涵の萌萌美乐蒂有漂②.bds",
-      "thumb": "诗涵の萌萌美乐蒂有漂②.bds_py_26_light_thumb.png",
-      "full": "诗涵の萌萌美乐蒂有漂②.bds_py_26_light.png"
-    },
-    {
-      "name": "诗涵の萌萌美乐蒂 有漂①",
-      "file": "诗涵の萌萌美乐蒂有漂①.bds",
-      "thumb": "诗涵の萌萌美乐蒂有漂①.bds_py_26_light_thumb.png",
-      "full": "诗涵の萌萌美乐蒂有漂①.bds_py_26_light.png"
-    },
     {
       "name": "诗涵の萌萌美乐蒂 无漂②",
       "file": "诗涵の萌萌美乐蒂无漂②.bdi",
@@ -50,6 +26,30 @@
       "file": "诗涵の萌萌美乐蒂无漂①.bdi",
       "thumb": "诗涵の萌萌美乐蒂无漂①.bdi_py_26_light_thumb.png",
       "full": "诗涵の萌萌美乐蒂无漂①.bdi_py_26_light.png"
+    },
+    {
+      "name": "诗涵の萌萌美乐蒂 无漂①",
+      "file": "诗涵の萌萌美乐蒂无漂①.bds",
+      "thumb": "诗涵の萌萌美乐蒂无漂①.bds_py_26_light_thumb.png",
+      "full": "诗涵の萌萌美乐蒂无漂①.bds_py_26_light.png"
+    },
+    {
+      "name": "诗涵の萌萌美乐蒂 无漂②",
+      "file": "诗涵の萌萌美乐蒂无漂②.bds",
+      "thumb": "诗涵の萌萌美乐蒂无漂②.bds_py_26_light_thumb.png",
+      "full": "诗涵の萌萌美乐蒂无漂②.bds_py_26_light.png"
+    },
+    {
+      "name": "诗涵の萌萌美乐蒂 有漂②",
+      "file": "诗涵の萌萌美乐蒂有漂②.bds",
+      "thumb": "诗涵の萌萌美乐蒂有漂②.bds_py_26_light_thumb.png",
+      "full": "诗涵の萌萌美乐蒂有漂②.bds_py_26_light.png"
+    },
+    {
+      "name": "诗涵の萌萌美乐蒂 有漂①",
+      "file": "诗涵の萌萌美乐蒂有漂①.bds",
+      "thumb": "诗涵の萌萌美乐蒂有漂①.bds_py_26_light_thumb.png",
+      "full": "诗涵の萌萌美乐蒂有漂①.bds_py_26_light.png"
     }
   ]
 }
